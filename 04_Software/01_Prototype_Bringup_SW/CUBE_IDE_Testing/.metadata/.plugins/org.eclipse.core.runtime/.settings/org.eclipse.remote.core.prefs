@@ -1,0 +1,11 @@
+connections/org.eclipse.remote.serial.core.connectionType/SHT/serial.baudRate=11
+connections/org.eclipse.remote.serial.core.connectionType/SHT/serial.byteSize=3
+connections/org.eclipse.remote.serial.core.connectionType/SHT/serial.parity=0
+connections/org.eclipse.remote.serial.core.connectionType/SHT/serial.portName=COM3
+connections/org.eclipse.remote.serial.core.connectionType/SHT/serial.stopBits=0
+connections/org.eclipse.remote.serial.core.connectionType/SHT40/serial.baudRate=11
+connections/org.eclipse.remote.serial.core.connectionType/SHT40/serial.byteSize=3
+connections/org.eclipse.remote.serial.core.connectionType/SHT40/serial.parity=0
+connections/org.eclipse.remote.serial.core.connectionType/SHT40/serial.portName=COM3
+connections/org.eclipse.remote.serial.core.connectionType/SHT40/serial.stopBits=0
+eclipse.preferences.version=1

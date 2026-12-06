@@ -1,0 +1,719 @@
+Removed Pin From Net: NetName=3V3_SYS_SUPPLY_EN_1 Pin=IC12000-4
+Removed Pin From Net: NetName=TRAY_ENDSTOP_BACK_1 Pin=IC12000-8
+Removed Pin From Net: NetName=TRAY_ENDSTOP_FRONT_1 Pin=IC12000-9
+Removed Pin From Net: NetName=I2C2_SDA_1 Pin=IC12000-10
+Removed Pin From Net: NetName=I2C2_SCL_1 Pin=IC12000-11
+Removed Pin From Net: NetName=DRV_NTC_ADC Pin=IC12000-18
+Removed Pin From Net: NetName=UV_DETECTION_1 Pin=IC12000-19
+Removed Pin From Net: NetName=STEP_DRV_F\A\U\L\T Pin=IC12000-48
+Removed Pin From Net: NetName=AC_FAN_EN_1 Pin=IC12000-87
+Removed Pin From Net: NetName=AC_HEATER_CLK_PULSE_1 Pin=IC12000-89
+Removed Pin From Net: NetName=AC_HEATER_EN_1 Pin=IC12000-90
+Removed Pin From Net: NetName=WATER_VALVE2_EN Pin=IC12000-92
+Removed Pin From Net: NetName=WATER_VALVE1_EN Pin=IC12000-93
+Removed Pin From Net: NetName=DISPLAY_CAN_RX_1 Pin=IC12000-103
+Removed Pin From Net: NetName=DISPLAY_CAN_TX_1 Pin=IC12000-104
+Removed Pin From Net: NetName=BUZZER_PWM Pin=IC12000-110
+Removed Pin From Net: NetName=I2C1_SCL_1 Pin=J8000-2
+Removed Pin From Net: NetName=I2C1_SDA_1 Pin=J8000-4
+Removed Pin From Net: NetName=I2C2_SCL_1 Pin=J8001-2
+Removed Pin From Net: NetName=I2C2_SDA_1 Pin=J8001-4
+Removed Pin From Net: NetName=I2C1_SCL_1 Pin=R8000-1
+Removed Pin From Net: NetName=I2C1_SDA_1 Pin=R8001-1
+Removed Pin From Net: NetName=I2C2_SCL_1 Pin=R8002-1
+Removed Pin From Net: NetName=I2C2_SDA_1 Pin=R8003-1
+Change Component Comment : Designator=R9015 Old Comment=150Ohm New Comment=120Ohm
+Change Component Comment : Designator=IC9002 Old Comment=MOC3061SR2M New Comment=MOC3063SR2M
+Change Component Comment : Designator=IC12000 Old Comment=STM32F407ZGT7 New Comment=STM32F407ZGT6
+Change Component Comment : Designator=IC9004 Old Comment=STWD100YNXWY3F New Comment=STWD100YNYWY3F
+Change component parameters: Designator = "IC9002" ("IC9002"); Footprint = "SOT254P916X508-6N"; UniqueID = "\QEAKJDJM\LBUKPMKL" ("\QEAKJDJM\LBUKPMKL")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/onsemi/MOC3063SR2M/401991?s=N4IgTCBcDaILIHkDCBmADCAugXyA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/onsemi/MOC3063SR2M?qs=K0aVCp%2F7QwbH1TzFfHvIYQ%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DigiKey Part Number"; Value = "MOC3063SR2MCT-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Number"; Value = "C13411"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Product Number"; Value = "MOC3063SR2M"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "512-MOC3063SR2M"; VariantName = "[No Variations]"
+Change component parameters: Designator = "IC9004" ("IC9004"); Footprint = "SOT23_5"; UniqueID = "\QEAKJDJM\DOLQPJKR" ("\QEAKJDJM\DOLQPJKR")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/stmicroelectronics/STWD100YNYWY3F/4576427?s=N4IgTCBcDaIMoBUDqARAjABgwTQHLaWwGYAxEAXQF8g"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/STMicroelectronics/STWD100YNYWY3F?qs=Rlwi1sSxVL6L9E%252Bf3VAjaQ%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DigiKey Part Number"; Value = "497-14411-1-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Number"; Value = "C155551"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Product Number"; Value = "STWD100YNYWY3F"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "511-STWD100YNYWY3F"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R9015" ("R9015"); Footprint = "RES_0603"; UniqueID = "\QEAKJDJM\DQZLTCGB" ("\QEAKJDJM\DQZLTCGB")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/vishay-dale/CRCW0603120RFKEA/1174562?s=N4IgjCBcoMxaBjKAzAhgGwM4FMA0IB7KAbXDBggF18AHAFyhAGU6AnASwDsBzEAX3xgAbPBBJIaLHkIkQMAJwAmACwjqIeoxYce-fIoAMADgCso8ZJz4ikUmEMACAPIALALaYQ6zZBABVTnY6J2QAWWxUTABXVmx%2BARBFWVjMdkw6AlYvPiA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/Vishay/CRCW0603120RFKEA?qs=HP0efwKA%252BANb9q4xlKAN1w%3D%3D"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DigiKey Part Number"; Value = "541-120HCT-ND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Number"; Value = "C844736"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Product Number"; Value = "CRCW0603120RFKEA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "71-CRCW0603-120-E3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "resistance"; Value = "120Ohm"; VariantName = "[No Variations]"
+Added Component: Designator=BAT12000(SMT_COIN_CELL)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/keystone-electronics/3034TR/4499408?s=N4IgTCBcDaINIFMCeBnALgewHYIAQGYAGfAFhAF0BfIA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/Keystone-Electronics/3034TR?qs=wOxb8XianXihGwOHp2TLxw%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "36-3034CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C5213768"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "3034TR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "534-3034TR"; VariantName = "[No Variations]"
+Added Component: Designator=C12023(CAP_0603)
+Add component (AddParameter): Name = "capacitance"; Value = "1uF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/taiyo-yuden/TMK107B7105KA-T/2714162?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwJgAbAhDJI6bPiKkQAZhqwZzEO048BI8QWoAGWJVnzFuAsUhkwAAgCtAMSasOkEAFVB-GwA8igAsjhoWACuvDjGIAC01FZQfFHK9mTkTGK5QA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "587-2984-1-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C92827"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "TMK107B7105KA-T"; VariantName = "[No Variations]"
+Added Component: Designator=C12024(CAP_0402)
+Add component (AddParameter): Name = "capacitance"; Value = "8pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/murata-electronics/GRM0225C1E8R0WA03L/6048112?s=N4IgjCBcoMxaBjKAzAhgGwM4FMA0IB7KAbRAHYAGAVhAF18AHAFyhAGUmAnASwDsBzEAF98YACzwQSSGix5CJcFQCcAJjFk6jFpHZc%2BgkSFUUxyydNk58RSKQAcAAgYAxLSGasAqr25MA8sgAstiomACunNjC%2BAC0qhZQXOHytqQ0tEJGCXZSqAyoCH4EnHRCQA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "490-13716-2-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "GRM0225C1E8R0WA03L"; VariantName = "[No Variations]"
+Added Component: Designator=C12025(CAP_0402)
+Add component (AddParameter): Name = "capacitance"; Value = "8pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/murata-electronics/GRM0225C1E8R0WA03L/6048112?s=N4IgjCBcoMxaBjKAzAhgGwM4FMA0IB7KAbRAHYAGAVhAF18AHAFyhAGUmAnASwDsBzEAF98YACzwQSSGix5CJcFQCcAJjFk6jFpHZc%2BgkSFUUxyydNk58RSKQAcAAgYAxLSGasAqr25MA8sgAstiomACunNjC%2BAC0qhZQXOHytqQ0tEJGCXZSqAyoCH4EnHRCQA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "490-13716-2-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "GRM0225C1E8R0WA03L"; VariantName = "[No Variations]"
+Added Component: Designator=LED12000(DIOC1608X04N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/liteon/LTST-C190GKT/269230?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLkA7AhDJI6bPiKkKAVjBhVADhBMQbDt37CxBWJRlyFuAsUhlaABkpVyulu0hdegkeJAAtNSWULwArkp2ZKq6onFAA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/LITEON/LTST-C190GKT?qs=drxkyCeiWgbQzclgbojDOg%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "160-LTST-C190GKTCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C125093"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "LTST-C190GKT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "859-LTST-C190GKT"; VariantName = "[No Variations]"
+Added Component: Designator=LED12001(DIOC1608X04N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/liteon/LTST-C190GKT/269230?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLkA7AhDJI6bPiKkKAVjBhVADhBMQbDt37CxBWJRlyFuAsUhlaABkpVyulu0hdegkeJAAtNSWULwArkp2ZKq6onFAA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/LITEON/LTST-C190GKT?qs=drxkyCeiWgbQzclgbojDOg%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "160-LTST-C190GKTCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C125093"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "LTST-C190GKT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "859-LTST-C190GKT"; VariantName = "[No Variations]"
+Added Component: Designator=LED12002(DIOC1608X04N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Digikey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/liteon/LTST-C190GKT/269230?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLkA7AhDJI6bPiKkKAVjBhVADhBMQbDt37CxBWJRlyFuAsUhlaABkpVyulu0hdegkeJAAtNSWULwArkp2ZKq6onFAA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/LITEON/LTST-C190GKT?qs=drxkyCeiWgbQzclgbojDOg%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "160-LTST-C190GKTCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C125093"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "LTST-C190GKT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "859-LTST-C190GKT"; VariantName = "[No Variations]"
+Added Component: Designator=R8014(RES_0402)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-2GE0R00X/146727"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "P0.0JCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "ERJ-2GE0R00X"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "0 Ohm Jump"; VariantName = "[No Variations]"
+Added Component: Designator=R8015(RES_0402)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-2GE0R00X/146727"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "P0.0JCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "ERJ-2GE0R00X"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "0 Ohm Jump"; VariantName = "[No Variations]"
+Added Component: Designator=R8016(RES_0402)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-2GE0R00X/146727"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "P0.0JCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "ERJ-2GE0R00X"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "0 Ohm Jump"; VariantName = "[No Variations]"
+Added Component: Designator=R8017(RES_0402)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-2GE0R00X/146727"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "P0.0JCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "ERJ-2GE0R00X"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "0 Ohm Jump"; VariantName = "[No Variations]"
+Added Component: Designator=R11004(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKlwAAgDWAeQAWAWywgmINhwCqAvq10oAsjjRYArjxxiCAWmoKlvK5qxJBk8gyi4iB%2BoSAeWHxYrIQ8pqJAA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "New link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/YAGEO/RC0603FR-071KL?qs=VU8sRB4EgwApHsk4rF%2F3zg%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "311-1.00KHRCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C22548"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "1kOhm"; VariantName = "[No Variations]"
+Added Component: Designator=R12001(RES_0402)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-2GE0R00X/146727"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "P0.0JCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "ERJ-2GE0R00X"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "0 Ohm Jump"; VariantName = "[No Variations]"
+Added Component: Designator=R12002(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKlwAAgDWAeQAWAWywgmINhwCqAvq10oAsjjRYArjxxiCAWmoKlvK5qxJBk8gyi4iB%2BoSAeWHxYrIQ8pqJAA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "New link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/YAGEO/RC0603FR-071KL?qs=VU8sRB4EgwApHsk4rF%2F3zg%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "311-1.00KHRCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C22548"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "1kOhm"; VariantName = "[No Variations]"
+Added Component: Designator=R12003(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKlwAAgDWAeQAWAWywgmINhwCqAvq10oAsjjRYArjxxiCAWmoKlvK5qxJBk8gyi4iB%2BoSAeWHxYrIQ8pqJAA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "New link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/YAGEO/RC0603FR-071KL?qs=VU8sRB4EgwApHsk4rF%2F3zg%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "311-1.00KHRCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C22548"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "1kOhm"; VariantName = "[No Variations]"
+Added Component: Designator=R12004(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4BdAgBwBcoQBlVgJwEsAdgHMQAXwLUADAA4ArAhDJI6bPiKlwAAgDWAeQAWAWywgmINhwCqAvq10oAsjjRYArjxxiCAWmoKlvK5qxJBk8gyi4iB%2BoSAeWHxYrIQ8pqJAA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "New link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/YAGEO/RC0603FR-071KL?qs=VU8sRB4EgwApHsk4rF%2F3zg%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "311-1.00KHRCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C22548"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "603-RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "1kOhm"; VariantName = "[No Variations]"
+Added Component: Designator=R12005(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603ZT0R00/1756908"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "RMCF0603ZT0R00CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "RMCF0603ZT0R00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "0 Ohm Jump"; VariantName = "[No Variations]"
+Added Component: Designator=R12006(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603ZT0R00/1756908"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "RMCF0603ZT0R00CT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "RMCF0603ZT0R00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "0 Ohm Jump"; VariantName = "[No Variations]"
+Added Component: Designator=R12007(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/MCT06030C1002FP500/1850440"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/Vishay-Beyschlag/MCT06030C1002FP500?qs=Wvg1umJc15zoHgIjwqoGHw%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "MCT0603-10.0K-CFCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C161803"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "MCT06030C1002FP500"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "594-MCT06030C1002FP5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "10kOhm"; VariantName = "[No Variations]"
+Added Component: Designator=R12008(RES_0603)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/MCT06030C1002FP500/1850440"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/Vishay-Beyschlag/MCT06030C1002FP500?qs=Wvg1umJc15zoHgIjwqoGHw%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "MCT0603-10.0K-CFCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C161803"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "MCT06030C1002FP500"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "594-MCT06030C1002FP5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "resistance"; Value = "10kOhm"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Add Component: Footprint Not Found TestPoint
+Added Component: Designator=XTAL12001(XTAL_ABS07-32.768KHZ-7-T)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.digikey.com/en/products/detail/ndk-america-inc/STDCSU1-8M/1788472"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://eu.mouser.com/en/ProductDetail/ABRACON/ABS07-32.768KHZ-7-T?qs=2nyfZ6BV3oibNEFok2qBLA%3D%3D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DigiKey Part Number"; Value = "535-9543-1-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "frequency"; Value = "32.768kHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Number"; Value = "C276424"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Product Number"; Value = "ABS07-32.768KHZ-7-T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "815-ABS07-32.768K7T"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found CAP_0402
+Add Component: Footprint Not Found CAP_0402
+Added Pin To Net: NetName=GND Pin=BAT12000-N
+Added Pin To Net: NetName=VBAT_12 Pin=BAT12000-P
+Added Pin To Net: NetName=VBAT_12 Pin=BAT12000-P
+Added Pin To Net: NetName=GND Pin=C12023-1
+Added Pin To Net: NetName=VBAT_12 Pin=C12023-2
+Added Pin To Net: NetName=GND Pin=C12024-1
+Added Pin To Net: NetName=GND Pin=C12025-1
+Added Pin To Net: NetName=TRAY_ENDSTOP_BACK_1 Pin=IC12000-2
+Added Pin To Net: NetName=TRAY_ENDSTOP_FRONT_1 Pin=IC12000-3
+Added Pin To Net: NetName=BUZZER_PWM Pin=IC12000-4
+Added Pin To Net: NetName=3V3_SYS_SUPPLY_EN_1 Pin=IC12000-5
+Added Pin To Net: NetName=DRV_NTC_ADC Pin=IC12000-28
+Added Pin To Net: NetName=UV_DETECTION_1 Pin=IC12000-29
+Added Pin To Net: NetName=STEP_DRV_F\A\U\L\T Pin=IC12000-58
+Added Pin To Net: NetName=WATER_VALVE1_EN Pin=IC12000-59
+Added Pin To Net: NetName=WATER_VALVE2_EN Pin=IC12000-63
+Added Pin To Net: NetName=I2C2_SCL_1 Pin=IC12000-69
+Added Pin To Net: NetName=I2C2_SDA_1 Pin=IC12000-70
+Added Pin To Net: NetName=AC_HEATER_CLK_PULSE_1 Pin=IC12000-78
+Added Pin To Net: NetName=AC_HEATER_EN_1 Pin=IC12000-80
+Added Pin To Net: NetName=AC_FAN_EN_1 Pin=IC12000-85
+Added Pin To Net: NetName=DISPLAY_CAN_RX_1 Pin=IC12000-114
+Added Pin To Net: NetName=DISPLAY_CAN_TX_1 Pin=IC12000-115
+Added Pin To Net: NetName=GND Pin=LED12000-2
+Added Pin To Net: NetName=GND Pin=LED12001-2
+Added Pin To Net: NetName=GND Pin=LED12002-2
+Added Pin To Net: NetName=I2C1_SCL_1 Pin=R8014-1
+Added Pin To Net: NetName=I2C1_SDA_1 Pin=R8015-1
+Added Pin To Net: NetName=I2C2_SCL_1 Pin=R8016-1
+Added Pin To Net: NetName=I2C2_SDA_1 Pin=R8017-1
+Added Pin To Net: NetName=NetBUZ11000_2 Pin=R11004-1
+Added Pin To Net: NetName=5V-SYS Pin=R11004-2
+Added Pin To Net: NetName=PDR_ON_12 Pin=R12001-1
+Added Pin To Net: NetName=3V3-MCU Pin=R12001-2
+Added Pin To Net: NetName=3V3-MCU Pin=R12005-2
+Added Pin To Net: NetName=3V3-MCU Pin=R12006-2
+Added Pin To Net: NetName=GND Pin=R12007-1
+Added Pin To Net: NetName=GND Pin=R12008-1
+Add Pin To Net: Unknown Pin: Pin TP3000-1
+Add Pin To Net: Unknown Pin: Pin TP3001-1
+Add Pin To Net: Unknown Pin: Pin TP3002-1
+Add Pin To Net: Unknown Pin: Pin TP3003-1
+Add Pin To Net: Unknown Pin: Pin TP3004-1
+Add Pin To Net: Unknown Pin: Pin TP3005-1
+Add Pin To Net: Unknown Pin: Pin TP3006-1
+Add Pin To Net: Unknown Pin: Pin TP4000-1
+Add Pin To Net: Unknown Pin: Pin TP4001-1
+Add Pin To Net: Unknown Pin: Pin TP4002-1
+Add Pin To Net: Unknown Pin: Pin TP4003-1
+Add Pin To Net: Unknown Pin: Pin TP4004-1
+Add Pin To Net: Unknown Pin: Pin TP4005-1
+Add Pin To Net: Unknown Pin: Pin TP4006-1
+Add Pin To Net: Unknown Pin: Pin TP4007-1
+Add Pin To Net: Unknown Pin: Pin TP4008-1
+Add Pin To Net: Unknown Pin: Pin TP4009-1
+Add Pin To Net: Unknown Pin: Pin TP5000-1
+Add Pin To Net: Unknown Pin: Pin TP5001-1
+Add Pin To Net: Unknown Pin: Pin TP5002-1
+Add Pin To Net: Unknown Pin: Pin TP5003-1
+Add Pin To Net: Unknown Pin: Pin TP5004-1
+Add Pin To Net: Unknown Pin: Pin TP5005-1
+Add Pin To Net: Unknown Pin: Pin TP5006-1
+Add Pin To Net: Unknown Pin: Pin TP5007-1
+Add Pin To Net: Unknown Pin: Pin TP5008-1
+Add Pin To Net: Unknown Pin: Pin TP5009-1
+Add Pin To Net: Unknown Pin: Pin TP6000-1
+Add Pin To Net: Unknown Pin: Pin TP6001-1
+Add Pin To Net: Unknown Pin: Pin TP6002-1
+Add Pin To Net: Unknown Pin: Pin TP6003-1
+Add Pin To Net: Unknown Pin: Pin TP6004-1
+Add Pin To Net: Unknown Pin: Pin TP6005-1
+Add Pin To Net: Unknown Pin: Pin TP6006-1
+Add Pin To Net: Unknown Pin: Pin TP6007-1
+Add Pin To Net: Unknown Pin: Pin TP6008-1
+Add Pin To Net: Unknown Pin: Pin TP7000-1
+Add Pin To Net: Unknown Pin: Pin TP7001-1
+Add Pin To Net: Unknown Pin: Pin TP7002-1
+Add Pin To Net: Unknown Pin: Pin TP7003-1
+Add Pin To Net: Unknown Pin: Pin TP7004-1
+Add Pin To Net: Unknown Pin: Pin TP7005-1
+Add Pin To Net: Unknown Pin: Pin TP7006-1
+Add Pin To Net: Unknown Pin: Pin TP7007-1
+Add Pin To Net: Unknown Pin: Pin TP7008-1
+Add Pin To Net: Unknown Pin: Pin TP7009-1
+Add Pin To Net: Unknown Pin: Pin TP8004-1
+Add Pin To Net: Unknown Pin: Pin TP8005-1
+Add Pin To Net: Unknown Pin: Pin TP8006-1
+Add Pin To Net: Unknown Pin: Pin TP8007-1
+Add Pin To Net: Unknown Pin: Pin TP8008-1
+Add Pin To Net: Unknown Pin: Pin TP8009-1
+Add Pin To Net: Unknown Pin: Pin TP8010-1
+Add Pin To Net: Unknown Pin: Pin TP8011-1
+Add Pin To Net: Unknown Pin: Pin TP8012-1
+Add Pin To Net: Unknown Pin: Pin TP8013-1
+Add Pin To Net: Unknown Pin: Pin TP9000-1
+Add Pin To Net: Unknown Pin: Pin TP9001-1
+Add Pin To Net: Unknown Pin: Pin TP9002-1
+Add Pin To Net: Unknown Pin: Pin TP9003-1
+Add Pin To Net: Unknown Pin: Pin TP9004-1
+Add Pin To Net: Unknown Pin: Pin TP9005-1
+Add Pin To Net: Unknown Pin: Pin TP9006-1
+Add Pin To Net: Unknown Pin: Pin TP9007-1
+Add Pin To Net: Unknown Pin: Pin TP9008-1
+Add Pin To Net: Unknown Pin: Pin TP9009-1
+Add Pin To Net: Unknown Pin: Pin TP9010-1
+Add Pin To Net: Unknown Pin: Pin TP9011-1
+Add Pin To Net: Unknown Pin: Pin TP9012-1
+Add Pin To Net: Unknown Pin: Pin TP9013-1
+Add Pin To Net: Unknown Pin: Pin TP9014-1
+Add Pin To Net: Unknown Pin: Pin TP10000-1
+Add Pin To Net: Unknown Pin: Pin TP10001-1
+Add Pin To Net: Unknown Pin: Pin TP10002-1
+Add Pin To Net: Unknown Pin: Pin TP10003-1
+Add Pin To Net: Unknown Pin: Pin TP10004-1
+Add Pin To Net: Unknown Pin: Pin TP10005-1
+Add Pin To Net: Unknown Pin: Pin TP10006-1
+Add Pin To Net: Unknown Pin: Pin TP10007-1
+Add Pin To Net: Unknown Pin: Pin TP10008-1
+Add Pin To Net: Unknown Pin: Pin TP10009-1
+Add Pin To Net: Unknown Pin: Pin TP10010-1
+Add Pin To Net: Unknown Pin: Pin TP10011-1
+Add Pin To Net: Unknown Pin: Pin TP10012-1
+Add Pin To Net: Unknown Pin: Pin TP10013-1
+Add Pin To Net: Unknown Pin: Pin TP10014-1
+Add Pin To Net: Unknown Pin: Pin TP10015-1
+Add Pin To Net: Unknown Pin: Pin TP10016-1
+Add Pin To Net: Unknown Pin: Pin TP10017-1
+Add Pin To Net: Unknown Pin: Pin TP10018-1
+Add Pin To Net: Unknown Pin: Pin TP10019-1
+Add Pin To Net: Unknown Pin: Pin TP10020-1
+Add Pin To Net: Unknown Pin: Pin TP10021-1
+Add Pin To Net: Unknown Pin: Pin TP10022-1
+Add Pin To Net: Unknown Pin: Pin TP10023-1
+Add Pin To Net: Unknown Pin: Pin TP10024-1
+Add Pin To Net: Unknown Pin: Pin TP10025-1
+Add Pin To Net: Unknown Pin: Pin TP10026-1
+Add Pin To Net: Unknown Pin: Pin TP10027-1
+Add Pin To Net: Unknown Pin: Pin TP10028-1
+Add Pin To Net: Unknown Pin: Pin TP10029-1
+Add Pin To Net: Unknown Pin: Pin TP10030-1
+Add Pin To Net: Unknown Pin: Pin TP10031-1
+Add Pin To Net: Unknown Pin: Pin TP10032-1
+Add Pin To Net: Unknown Pin: Pin TP10033-1
+Add Pin To Net: Unknown Pin: Pin TP10034-1
+Add Pin To Net: Unknown Pin: Pin TP10035-1
+Add Pin To Net: Unknown Pin: Pin TP10036-1
+Add Pin To Net: Unknown Pin: Pin TP10037-1
+Add Pin To Net: Unknown Pin: Pin TP11000-1
+Add Pin To Net: Unknown Pin: Pin TP11001-1
+Add Pin To Net: Unknown Pin: Pin TP11002-1
+Add Pin To Net: Unknown Pin: Pin TP11003-1
+Add Pin To Net: Unknown Pin: Pin TP11004-1
+Add Pin To Net: Unknown Pin: Pin TP11005-1
+Add Pin To Net: Unknown Pin: Pin TP12000-1
+Add Pin To Net: Unknown Pin: Pin TP12003-1
+Add Pin To Net: Unknown Pin: Pin TP12004-1
+Add Pin To Net: Unknown Pin: Pin TP12005-1
+Add Pin To Net: Unknown Pin: Pin TP12006-1
+Add Pin To Net: Unknown Pin: Pin TP12007-1
+Add Pin To Net: Unknown Pin: Pin XTAL_C12000-1
+Add Pin To Net: Unknown Pin: Pin XTAL_C12000-2
+Add Pin To Net: Unknown Pin: Pin XTAL_C12001-1
+Add Pin To Net: Unknown Pin: Pin XTAL_C12001-2
+Added Pin To Net: NetName=BOOT0_12 Pin=IC12000-138
+Added Pin To Net: NetName=BOOT0_12 Pin=R12005-1
+Added Pin To Net: NetName=BOOT0_12 Pin=R12007-2
+Added Net: Name=BOOT0_12
+Added Pin To Net: NetName=BOOT1_12 Pin=IC12000-48
+Added Pin To Net: NetName=BOOT1_12 Pin=R12006-1
+Added Pin To Net: NetName=BOOT1_12 Pin=R12008-2
+Added Net: Name=BOOT1_12
+Added Pin To Net: NetName=DEBUG_LED1_12 Pin=IC12000-73
+Added Pin To Net: NetName=DEBUG_LED1_12 Pin=R12002-2
+Added Net: Name=DEBUG_LED1_12
+Added Pin To Net: NetName=DEBUG_LED2_12 Pin=IC12000-74
+Added Pin To Net: NetName=DEBUG_LED2_12 Pin=R12003-2
+Added Net: Name=DEBUG_LED2_12
+Added Pin To Net: NetName=DEBUG_LED3_12 Pin=IC12000-75
+Added Pin To Net: NetName=DEBUG_LED3_12 Pin=R12004-2
+Added Net: Name=DEBUG_LED3_12
+Added Pin To Net: NetName=LSE_OSC_IN_12 Pin=C12024-2
+Added Pin To Net: NetName=LSE_OSC_IN_12 Pin=IC12000-8
+Added Pin To Net: NetName=LSE_OSC_IN_12 Pin=XTAL12001-2
+Added Net: Name=LSE_OSC_IN_12
+Added Pin To Net: NetName=LSE_OSC_OUT_12 Pin=C12025-2
+Added Pin To Net: NetName=LSE_OSC_OUT_12 Pin=IC12000-9
+Added Pin To Net: NetName=LSE_OSC_OUT_12 Pin=XTAL12001-1
+Added Net: Name=LSE_OSC_OUT_12
+Added Pin To Net: NetName=NetIC12000_103 Pin=IC12000-103
+Added Net: Name=NetIC12000_103
+Added Pin To Net: NetName=NetIC12000_104 Pin=IC12000-104
+Added Net: Name=NetIC12000_104
+Added Pin To Net: NetName=NetJ8000_2 Pin=J8000-2
+Added Pin To Net: NetName=NetJ8000_2 Pin=R8000-1
+Added Pin To Net: NetName=NetJ8000_2 Pin=R8014-2
+Added Net: Name=NetJ8000_2
+Added Pin To Net: NetName=NetJ8000_4 Pin=J8000-4
+Added Pin To Net: NetName=NetJ8000_4 Pin=R8001-1
+Added Pin To Net: NetName=NetJ8000_4 Pin=R8015-2
+Added Net: Name=NetJ8000_4
+Added Pin To Net: NetName=NetJ8001_2 Pin=J8001-2
+Added Pin To Net: NetName=NetJ8001_2 Pin=R8002-1
+Added Pin To Net: NetName=NetJ8001_2 Pin=R8016-2
+Added Net: Name=NetJ8001_2
+Added Pin To Net: NetName=NetJ8001_4 Pin=J8001-4
+Added Pin To Net: NetName=NetJ8001_4 Pin=R8003-1
+Added Pin To Net: NetName=NetJ8001_4 Pin=R8017-2
+Added Net: Name=NetJ8001_4
+Added Pin To Net: NetName=NetLED12000_1 Pin=LED12000-1
+Added Pin To Net: NetName=NetLED12000_1 Pin=R12002-1
+Added Net: Name=NetLED12000_1
+Added Pin To Net: NetName=NetLED12001_1 Pin=LED12001-1
+Added Pin To Net: NetName=NetLED12001_1 Pin=R12003-1
+Added Net: Name=NetLED12001_1
+Added Pin To Net: NetName=NetLED12002_1 Pin=LED12002-1
+Added Pin To Net: NetName=NetLED12002_1 Pin=R12004-1
+Added Net: Name=NetLED12002_1
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component BAT12000 3034TR
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component C12023 1uF
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component C12024 8pF
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component C12025 8pF
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component LED12000 GREEN LED
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component LED12001 GREEN LED
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component LED12002 GREEN LED
+Added Member To Class: ClassName=U_SENSOR_INTERFACE Member=Component R8014 0 Ohm Jump
+Added Member To Class: ClassName=U_SENSOR_INTERFACE Member=Component R8015 0 Ohm Jump
+Added Member To Class: ClassName=U_SENSOR_INTERFACE Member=Component R8016 0 Ohm Jump
+Added Member To Class: ClassName=U_SENSOR_INTERFACE Member=Component R8017 0 Ohm Jump
+Added Member To Class: ClassName=U_LED_AND_BUZZER Member=Component R11004 1kOhm
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12001 0 Ohm Jump
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12002 1kOhm
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12003 1kOhm
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12004 1kOhm
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12005 0 Ohm Jump
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12006 0 Ohm Jump
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12007 10kOhm
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component R12008 10kOhm
+Add Class Member: Failed to add class member : Component TP3000 Test point
+Add Class Member: Failed to add class member : Component TP3001 Test point
+Add Class Member: Failed to add class member : Component TP3002 Test point
+Add Class Member: Failed to add class member : Component TP3003 Test point
+Add Class Member: Failed to add class member : Component TP3004 Test point
+Add Class Member: Failed to add class member : Component TP3005 Test point
+Add Class Member: Failed to add class member : Component TP3006 Test point
+Add Class Member: Failed to add class member : Component TP4000 Test point
+Add Class Member: Failed to add class member : Component TP4001 Test point
+Add Class Member: Failed to add class member : Component TP4002 Test point
+Add Class Member: Failed to add class member : Component TP4003 Test point
+Add Class Member: Failed to add class member : Component TP4004 Test point
+Add Class Member: Failed to add class member : Component TP4005 Test point
+Add Class Member: Failed to add class member : Component TP4006 Test point
+Add Class Member: Failed to add class member : Component TP4007 Test point
+Add Class Member: Failed to add class member : Component TP4008 Test point
+Add Class Member: Failed to add class member : Component TP4009 Test point
+Add Class Member: Failed to add class member : Component TP5000 Test point
+Add Class Member: Failed to add class member : Component TP5001 Test point
+Add Class Member: Failed to add class member : Component TP5002 Test point
+Add Class Member: Failed to add class member : Component TP5003 Test point
+Add Class Member: Failed to add class member : Component TP5004 Test point
+Add Class Member: Failed to add class member : Component TP5005 Test point
+Add Class Member: Failed to add class member : Component TP5006 Test point
+Add Class Member: Failed to add class member : Component TP5007 Test point
+Add Class Member: Failed to add class member : Component TP5008 Test point
+Add Class Member: Failed to add class member : Component TP5009 Test point
+Add Class Member: Failed to add class member : Component TP6000 Test point
+Add Class Member: Failed to add class member : Component TP6001 Test point
+Add Class Member: Failed to add class member : Component TP6002 Test point
+Add Class Member: Failed to add class member : Component TP6003 Test point
+Add Class Member: Failed to add class member : Component TP6004 Test point
+Add Class Member: Failed to add class member : Component TP6005 Test point
+Add Class Member: Failed to add class member : Component TP6006 Test point
+Add Class Member: Failed to add class member : Component TP6007 Test point
+Add Class Member: Failed to add class member : Component TP6008 Test point
+Add Class Member: Failed to add class member : Component TP7000 Test point
+Add Class Member: Failed to add class member : Component TP7001 Test point
+Add Class Member: Failed to add class member : Component TP7002 Test point
+Add Class Member: Failed to add class member : Component TP7003 Test point
+Add Class Member: Failed to add class member : Component TP7004 Test point
+Add Class Member: Failed to add class member : Component TP7005 Test point
+Add Class Member: Failed to add class member : Component TP7006 Test point
+Add Class Member: Failed to add class member : Component TP7007 Test point
+Add Class Member: Failed to add class member : Component TP7008 Test point
+Add Class Member: Failed to add class member : Component TP7009 Test point
+Add Class Member: Failed to add class member : Component TP8000 Test point
+Add Class Member: Failed to add class member : Component TP8001 Test point
+Add Class Member: Failed to add class member : Component TP8002 Test point
+Add Class Member: Failed to add class member : Component TP8003 Test point
+Add Class Member: Failed to add class member : Component TP8004 Test point
+Add Class Member: Failed to add class member : Component TP8005 Test point
+Add Class Member: Failed to add class member : Component TP8006 Test point
+Add Class Member: Failed to add class member : Component TP8007 Test point
+Add Class Member: Failed to add class member : Component TP8008 Test point
+Add Class Member: Failed to add class member : Component TP8009 Test point
+Add Class Member: Failed to add class member : Component TP8010 Test point
+Add Class Member: Failed to add class member : Component TP8011 Test point
+Add Class Member: Failed to add class member : Component TP8012 Test point
+Add Class Member: Failed to add class member : Component TP8013 Test point
+Add Class Member: Failed to add class member : Component TP9000 Test point
+Add Class Member: Failed to add class member : Component TP9001 Test point
+Add Class Member: Failed to add class member : Component TP9002 Test point
+Add Class Member: Failed to add class member : Component TP9003 Test point
+Add Class Member: Failed to add class member : Component TP9004 Test point
+Add Class Member: Failed to add class member : Component TP9005 Test point
+Add Class Member: Failed to add class member : Component TP9006 Test point
+Add Class Member: Failed to add class member : Component TP9007 Test point
+Add Class Member: Failed to add class member : Component TP9008 Test point
+Add Class Member: Failed to add class member : Component TP9009 Test point
+Add Class Member: Failed to add class member : Component TP9010 Test point
+Add Class Member: Failed to add class member : Component TP9011 Test point
+Add Class Member: Failed to add class member : Component TP9012 Test point
+Add Class Member: Failed to add class member : Component TP9013 Test point
+Add Class Member: Failed to add class member : Component TP9014 Test point
+Add Class Member: Failed to add class member : Component TP10000 Test point
+Add Class Member: Failed to add class member : Component TP10001 Test point
+Add Class Member: Failed to add class member : Component TP10002 Test point
+Add Class Member: Failed to add class member : Component TP10003 Test point
+Add Class Member: Failed to add class member : Component TP10004 Test point
+Add Class Member: Failed to add class member : Component TP10005 Test point
+Add Class Member: Failed to add class member : Component TP10006 Test point
+Add Class Member: Failed to add class member : Component TP10007 Test point
+Add Class Member: Failed to add class member : Component TP10008 Test point
+Add Class Member: Failed to add class member : Component TP10009 Test point
+Add Class Member: Failed to add class member : Component TP10010 Test point
+Add Class Member: Failed to add class member : Component TP10011 Test point
+Add Class Member: Failed to add class member : Component TP10012 Test point
+Add Class Member: Failed to add class member : Component TP10013 Test point
+Add Class Member: Failed to add class member : Component TP10014 Test point
+Add Class Member: Failed to add class member : Component TP10015 Test point
+Add Class Member: Failed to add class member : Component TP10016 Test point
+Add Class Member: Failed to add class member : Component TP10017 Test point
+Add Class Member: Failed to add class member : Component TP10018 Test point
+Add Class Member: Failed to add class member : Component TP10019 Test point
+Add Class Member: Failed to add class member : Component TP10020 Test point
+Add Class Member: Failed to add class member : Component TP10021 Test point
+Add Class Member: Failed to add class member : Component TP10022 Test point
+Add Class Member: Failed to add class member : Component TP10023 Test point
+Add Class Member: Failed to add class member : Component TP10024 Test point
+Add Class Member: Failed to add class member : Component TP10025 Test point
+Add Class Member: Failed to add class member : Component TP10026 Test point
+Add Class Member: Failed to add class member : Component TP10027 Test point
+Add Class Member: Failed to add class member : Component TP10028 Test point
+Add Class Member: Failed to add class member : Component TP10029 Test point
+Add Class Member: Failed to add class member : Component TP10030 Test point
+Add Class Member: Failed to add class member : Component TP10031 Test point
+Add Class Member: Failed to add class member : Component TP10032 Test point
+Add Class Member: Failed to add class member : Component TP10033 Test point
+Add Class Member: Failed to add class member : Component TP10034 Test point
+Add Class Member: Failed to add class member : Component TP10035 Test point
+Add Class Member: Failed to add class member : Component TP10036 Test point
+Add Class Member: Failed to add class member : Component TP10037 Test point
+Add Class Member: Failed to add class member : Component TP11000 Test point
+Add Class Member: Failed to add class member : Component TP11001 Test point
+Add Class Member: Failed to add class member : Component TP11002 Test point
+Add Class Member: Failed to add class member : Component TP11003 Test point
+Add Class Member: Failed to add class member : Component TP11004 Test point
+Add Class Member: Failed to add class member : Component TP11005 Test point
+Add Class Member: Failed to add class member : Component TP12000 Test point
+Add Class Member: Failed to add class member : Component TP12001 Test point
+Add Class Member: Failed to add class member : Component TP12002 Test point
+Add Class Member: Failed to add class member : Component TP12003 Test point
+Add Class Member: Failed to add class member : Component TP12004 Test point
+Add Class Member: Failed to add class member : Component TP12005 Test point
+Add Class Member: Failed to add class member : Component TP12006 Test point
+Add Class Member: Failed to add class member : Component TP12007 Test point
+Added Member To Class: ClassName=U_MAIN_CONTROLLER Member=Component XTAL12001 32.768kHz
+Add Class Member: Failed to add class member : Component XTAL_C12000 6pF
+Add Class Member: Failed to add class member : Component XTAL_C12001 6pF

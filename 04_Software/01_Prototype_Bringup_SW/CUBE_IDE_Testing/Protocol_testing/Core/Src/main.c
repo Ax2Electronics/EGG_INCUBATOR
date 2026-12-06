@@ -21,7 +21,8 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include <stdio.h>
+#include "SHT40.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -40,6 +41,8 @@
 /* USER CODE END PM */
 
 /* Private variables ---------------------------------------------------------*/
+I2C_HandleTypeDef hi2c1;
+
 SPI_HandleTypeDef hspi2;
 
 TIM_HandleTypeDef htim1;
@@ -56,6 +59,7 @@ static void MX_GPIO_Init(void);
 static void MX_USART2_UART_Init(void);
 static void MX_SPI2_Init(void);
 static void MX_TIM1_Init(void);
+static void MX_I2C1_Init(void);
 /* USER CODE BEGIN PFP */
 
 /* USER CODE END PFP */
@@ -86,6 +90,13 @@ void StepperDRV_Init(){
 	SPI2_WriteRegister(0x05, 0x05);
 	SPI2_WriteRegister(0x04, 0x88);
 }
+
+int _write(int file, char *ptr, int len)
+{
+    HAL_UART_Transmit(&huart2, (uint8_t *)ptr, len, HAL_MAX_DELAY);
+    return len;
+}
+
 /* USER CODE END 0 */
 
 /**
@@ -119,18 +130,21 @@ int main(void)
   MX_USART2_UART_Init();
   MX_SPI2_Init();
   MX_TIM1_Init();
+  MX_I2C1_Init();
   /* USER CODE BEGIN 2 */
-  StepperDRV_Init();
+//  StepperDRV_Init();
+//
+//  HAL_GPIO_WritePin(DRV_EN_GPIO_Port, DRV_EN_Pin, GPIO_PIN_SET);
+//    HAL_GPIO_WritePin(DRV_DIR_GPIO_Port, DRV_DIR_Pin, GPIO_PIN_SET);
+//    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
+//    HAL_Delay(6000); // 333Hz * 6s ≈ 2000 pulseva (3x sporije od 1kHz)
+//    HAL_TIM_PWM_Stop(&htim1, TIM_CHANNEL_4);
+  printf("\r\n--- SHT40 senzor - start ---\r\n");
 
-  HAL_GPIO_WritePin(DRV_EN_GPIO_Port, DRV_EN_Pin, GPIO_PIN_SET);
-    HAL_GPIO_WritePin(DRV_DIR_GPIO_Port, DRV_DIR_Pin, GPIO_PIN_SET);
-    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
-    HAL_Delay(6000); // 333Hz * 6s ≈ 2000 pulseva (3x sporije od 1kHz)
-    HAL_TIM_PWM_Stop(&htim1, TIM_CHANNEL_4);
+  SHT40_Data data;
+
   /* USER CODE END 2 */
 
-
-    HAL_Delay(1000); // pauza između smerova
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
   while (1)
@@ -138,22 +152,31 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-	  HAL_GPIO_WritePin(DRV_EN_GPIO_Port, DRV_EN_Pin, GPIO_PIN_SET);
-	    HAL_GPIO_WritePin(DRV_DIR_GPIO_Port, DRV_DIR_Pin, GPIO_PIN_RESET);
-	    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
-	    HAL_Delay(12000); // 333Hz * 6s ≈ 2000 pulseva (3x sporije od 1kHz)
-	    HAL_TIM_PWM_Stop(&htim1, TIM_CHANNEL_4);
+//	  HAL_GPIO_WritePin(DRV_EN_GPIO_Port, DRV_EN_Pin, GPIO_PIN_SET);
+//	    HAL_GPIO_WritePin(DRV_DIR_GPIO_Port, DRV_DIR_Pin, GPIO_PIN_RESET);
+//	    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
+//	    HAL_Delay(12000); // 333Hz * 6s ≈ 2000 pulseva (3x sporije od 1kHz)
+//	    HAL_TIM_PWM_Stop(&htim1, TIM_CHANNEL_4);
+//
+//	    HAL_Delay(3000); // pauza između smerova
+//
+//	    // 10 krugova u drugu stranu
+//	    HAL_GPIO_WritePin(DRV_DIR_GPIO_Port, DRV_DIR_Pin, GPIO_PIN_SET);
+//	    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
+//	    HAL_Delay(12000);
+//	    HAL_TIM_PWM_Stop(&htim1, TIM_CHANNEL_4);
+//
+//	    HAL_Delay(3000);
+      if (SHT40_ReadData(&hi2c1, &data) == HAL_OK)
+      {
+          printf("Temperatura: %.2f C, Vlaznost: %.2f %%\r\n", data.temperature, data.humidity);
+      }
+      else
+      {
+          printf("Greska pri citanju SHT40 senzora!\r\n");
+      }
 
-	    HAL_Delay(3000); // pauza između smerova
-
-	    // 10 krugova u drugu stranu
-	    HAL_GPIO_WritePin(DRV_DIR_GPIO_Port, DRV_DIR_Pin, GPIO_PIN_SET);
-	    HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
-	    HAL_Delay(12000);
-	    HAL_TIM_PWM_Stop(&htim1, TIM_CHANNEL_4);
-
-	    HAL_Delay(3000);
-
+      HAL_Delay(1000);
   }
   /* USER CODE END 3 */
 }
@@ -205,6 +228,40 @@ void SystemClock_Config(void)
 }
 
 /**
+  * @brief I2C1 Initialization Function
+  * @param None
+  * @retval None
+  */
+static void MX_I2C1_Init(void)
+{
+
+  /* USER CODE BEGIN I2C1_Init 0 */
+
+  /* USER CODE END I2C1_Init 0 */
+
+  /* USER CODE BEGIN I2C1_Init 1 */
+
+  /* USER CODE END I2C1_Init 1 */
+  hi2c1.Instance = I2C1;
+  hi2c1.Init.ClockSpeed = 100000;
+  hi2c1.Init.DutyCycle = I2C_DUTYCYCLE_2;
+  hi2c1.Init.OwnAddress1 = 0;
+  hi2c1.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+  hi2c1.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+  hi2c1.Init.OwnAddress2 = 0;
+  hi2c1.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+  hi2c1.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+  if (HAL_I2C_Init(&hi2c1) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  /* USER CODE BEGIN I2C1_Init 2 */
+
+  /* USER CODE END I2C1_Init 2 */
+
+}
+
+/**
   * @brief SPI2 Initialization Function
   * @param None
   * @retval None
@@ -225,7 +282,7 @@ static void MX_SPI2_Init(void)
   hspi2.Init.Direction = SPI_DIRECTION_2LINES;
   hspi2.Init.DataSize = SPI_DATASIZE_8BIT;
   hspi2.Init.CLKPolarity = SPI_POLARITY_LOW;
-  hspi2.Init.CLKPhase = SPI_PHASE_2EDGE;
+  hspi2.Init.CLKPhase = SPI_PHASE_1EDGE;
   hspi2.Init.NSS = SPI_NSS_SOFT;
   hspi2.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_16;
   hspi2.Init.FirstBit = SPI_FIRSTBIT_MSB;
@@ -265,7 +322,7 @@ static void MX_TIM1_Init(void)
   htim1.Instance = TIM1;
   htim1.Init.Prescaler = 83;
   htim1.Init.CounterMode = TIM_COUNTERMODE_UP;
-  htim1.Init.Period = 2999;
+  htim1.Init.Period = 999;
   htim1.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
   htim1.Init.RepetitionCounter = 0;
   htim1.Init.AutoReloadPreload = TIM_AUTORELOAD_PRELOAD_DISABLE;

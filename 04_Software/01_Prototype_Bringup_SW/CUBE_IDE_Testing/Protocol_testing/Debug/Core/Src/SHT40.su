@@ -1,0 +1,3 @@
+../Core/Src/SHT40.c:4:16:SHT40_CRC8	24	static
+../Core/Src/SHT40.c:22:19:SHT40_SoftReset	32	static
+../Core/Src/SHT40.c:33:19:SHT40_ReadData	40	static

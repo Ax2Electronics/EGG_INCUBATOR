@@ -1,0 +1,3 @@
+../Core/Src/SHT40.c:4:16:SHT40_CRC8	4
+../Core/Src/SHT40.c:22:19:SHT40_SoftReset	1
+../Core/Src/SHT40.c:33:19:SHT40_ReadData	7

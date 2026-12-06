@@ -1,6 +1,6 @@
 ################################################################################
 # Automatically-generated file. Do not edit!
-# Toolchain: GNU Tools for STM32 (10.3-2021.10)
+# Toolchain: GNU Tools for STM32 (14.3.rel1)
 ################################################################################
 
 -include ../makefile.init
@@ -61,7 +61,7 @@ main-build: Protocol_testing.elf secondary-outputs
 
 # Tool invocations
 Protocol_testing.elf Protocol_testing.map: $(OBJS) $(USER_OBJS) C:\Users\User\Desktop\PROJEKTI\EGG_INCUBATOR\EGG_INCUBATOR\04_Software\01_Prototype_Bringup_SW\CUBE_IDE_Testing\Protocol_testing\STM32F401RETX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "Protocol_testing.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\User\Desktop\PROJEKTI\EGG_INCUBATOR\EGG_INCUBATOR\04_Software\01_Prototype_Bringup_SW\CUBE_IDE_Testing\Protocol_testing\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Protocol_testing.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+	arm-none-eabi-gcc -o "Protocol_testing.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\User\Desktop\PROJEKTI\EGG_INCUBATOR\EGG_INCUBATOR\04_Software\01_Prototype_Bringup_SW\CUBE_IDE_Testing\Protocol_testing\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Protocol_testing.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

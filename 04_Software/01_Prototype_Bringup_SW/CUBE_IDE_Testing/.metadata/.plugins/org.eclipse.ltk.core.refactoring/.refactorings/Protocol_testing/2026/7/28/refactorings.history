@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Protocol_testing/Core/Inc/SHT40&apos; to &apos;SHT40.h&apos;" description="Rename resource &apos;SHT40&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Inc/SHT40" name="SHT40.h" stamp="1783357717708" updateReferences="true"/>
+</session>
